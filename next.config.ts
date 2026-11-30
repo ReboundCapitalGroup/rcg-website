@@ -3,6 +3,8 @@ const nextConfig = {
   typescript: { ignoreBuildErrors: true },
   async redirects() {
     return [
+      { source: '/index', destination: '/', permanent: true },
+      { source: '/es/index', destination: '/es', permanent: true },
       { source: '/privacy-policy', destination: '/privacy', permanent: true },
       { source: '/user-agreement', destination: '/terms', permanent: true },
       { source: '/foreclosure-consulting', destination: '/services/foreclosure-surplus', permanent: true },

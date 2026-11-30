@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import Link from 'next/link'
 import s from './home.module.css'
-import { L, toEn, toEs, type Lang } from '@/lib/i18n'
+import { L, toEn, toEs, type Lang, cleanPath } from '@/lib/i18n'
 import { useLang } from '@/lib/useLang'
 
 const PhoneIcon = ({ size = 13 }: { size?: number }) => (
@@ -166,7 +166,7 @@ const Globe = () => (
 
 export default function HomeHeader() {
   const [open, setOpen] = useState(false)
-  const pathname = usePathname() || '/'
+  const pathname = cleanPath(usePathname())
   const lang = useLang()
   const t = T[lang]
   const other = lang === 'es' ? toEn(pathname) : toEs(pathname)

@@ -48,3 +48,14 @@ export const L = (lang: Lang, href: string) => (lang === 'es' ? toEs(href) : hre
 
 /** Pick the string for the language. */
 export const tr = <T,>(lang: Lang, en: T, es: T): T => (lang === 'es' ? es : en)
+
+/**
+ * Clean up a pathname. When the home pages are pre-built, Next.js can report
+ * them as "/index" and "/es/index"; those are really "/" and "/es".
+ */
+export const cleanPath = (p: string | null | undefined): string => {
+  const path = p || '/'
+  if (path === '/index') return '/'
+  if (path === '/es/index') return '/es'
+  return path
+}
