@@ -52,6 +52,41 @@ const exists = (p) => {
 module.exports = {
   siteUrl: 'https://reboundcapitalgroup.com',
   generateRobotsTxt: true,
+  // robots.txt: open to search engines and AI assistants (search, answers and training),
+  // with a notice that the site must not be copied to build a competing site.
+  robotsTxtOptions: {
+    transformRobotsTxt: async () => `# Rebound Capital Group LLC, https://reboundcapitalgroup.com
+#
+# Search engines and AI assistants are welcome to crawl, index, cite,
+# summarize and learn from this site.
+#
+# Content-use notice: the text, design, code and branding of this site are
+# owned by Rebound Capital Group LLC. Do not reproduce, clone or repurpose
+# this site, its content or its design to build another website or a
+# competing service. See https://reboundcapitalgroup.com/terms (section 08).
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+# AI assistants and AI search (explicitly welcome)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+Sitemap: https://reboundcapitalgroup.com/sitemap.xml
+`,
+  },
   sitemapSize: 7000,
   // "Coming soon" page is noindex until real posts exist.
   exclude: ['/resources/blog', '/es/recursos/blog'],

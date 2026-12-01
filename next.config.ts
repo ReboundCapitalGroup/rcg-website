@@ -1,6 +1,19 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   typescript: { ignoreBuildErrors: true },
+  // Point AI agents to the site summary and sitemap (RFC 8288 Link headers).
+  async headers() {
+    return [
+      {
+        source: '/',
+        headers: [{ key: 'Link', value: '</llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"' }],
+      },
+      {
+        source: '/es',
+        headers: [{ key: 'Link', value: '</llms.txt>; rel="describedby"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml"' }],
+      },
+    ]
+  },
   async redirects() {
     return [
       { source: '/index', destination: '/', permanent: true },
