@@ -12,7 +12,7 @@ const STEPS = {
   { title: 'Free claim review', sub: 'Zero cost, zero obligation', desc: 'We confirm the claim amount, walk you through the process for your case, and answer every question. If there is nothing to recover, we tell you right away.' },
   { title: 'One simple agreement', sub: 'Contingency only', desc: 'One document. It explains our fee, taken only from the recovered amount, and lets us act for you. No upfront payment. No out-of-pocket costs at any point.' },
   { title: 'We handle everything', sub: 'Attorneys, filings, court dates', desc: 'Attorneys in our network file the claim, handle court correspondence, respond to objections and track every deadline. You do not need to appear in court or manage paperwork.' },
-  { title: 'Funds are released', sub: 'Court-ordered disbursement', desc: 'Once approved, the court or agency releases the funds. Most claims resolve in 30 to 90 days. Cases involving probate or competing claims can take longer.' },
+  { title: 'Funds are released', sub: 'Court-ordered disbursement', desc: 'Once approved, the court or agency releases the funds. Most claims resolve in 60 to 120 days. Cases involving probate or competing claims can take longer.' },
   { title: 'You get paid', sub: 'Your share, sent to you', desc: 'Your share of the recovered funds goes to you. Our fee comes out of the recovery. If we do not recover, you owe us nothing.' },
   ],
   es: [
@@ -20,7 +20,7 @@ const STEPS = {
     { title: 'Revisión gratis del reclamo', sub: 'Sin costo, sin compromiso', desc: 'Confirmamos el monto, le explicamos el proceso para su caso y respondemos todas sus preguntas. Si no hay nada que recuperar, se lo decimos de inmediato.' },
     { title: 'Un solo acuerdo sencillo', sub: 'Solo por contingencia', desc: 'Un documento. Explica nuestros honorarios, que salen únicamente del monto recuperado, y nos autoriza a actuar en su nombre. Sin pagos por adelantado. Sin gastos de su bolsillo en ningún momento.' },
     { title: 'Nosotros nos encargamos de todo', sub: 'Abogados, trámites, audiencias', desc: 'Los abogados de nuestra red presentan el reclamo, manejan la correspondencia con el tribunal, responden a objeciones y vigilan cada plazo. Usted no tiene que ir a la corte ni manejar papeleo.' },
-    { title: 'Se liberan los fondos', sub: 'Desembolso ordenado por el tribunal', desc: 'Una vez aprobado, el tribunal o la agencia libera los fondos. La mayoría de los reclamos se resuelven en 30 a 90 días. Los casos con sucesión o reclamos en competencia pueden tardar más.' },
+    { title: 'Se liberan los fondos', sub: 'Desembolso ordenado por el tribunal', desc: 'Una vez aprobado, el tribunal o la agencia libera los fondos. La mayoría de los reclamos se resuelven en 60 a 120 días. Los casos con sucesión o reclamos en competencia pueden tardar más.' },
     { title: 'Usted recibe su dinero', sub: 'Su parte, enviada a usted', desc: 'Su parte de los fondos recuperados se le entrega a usted. Nuestros honorarios salen de lo recuperado. Si no recuperamos, no nos debe nada.' },
   ],
 }
@@ -28,13 +28,13 @@ const STEPS = {
 const FAQS = {
   en: [
   { q: 'How do you get paid?', a: 'Strictly on contingency. We take a percentage of what we recover. If nothing is recovered, you pay nothing.' },
-  { q: 'How long does the process take?', a: 'Most claims resolve in 30 to 90 days. Cases involving probate or competing claims can take longer.' },
+  { q: 'How long does the process take?', a: 'Most claims resolve in 60 to 120 days. Cases involving probate or competing claims can take longer.' },
   { q: 'Do I need to hire my own attorney?', a: 'No. Attorneys in our network are part of the process on every claim. You do not need separate counsel.' },
   { q: 'Is there a deadline to claim?', a: 'Yes, and it varies by state and claim type. Some windows are short. If you have been told about surplus funds, contact us right away.' },
   ],
   es: [
     { q: '¿Cómo cobran ustedes?', a: 'Únicamente por contingencia. Tomamos un porcentaje de lo que recuperamos. Si no se recupera nada, usted no paga nada.' },
-    { q: '¿Cuánto tarda el proceso?', a: 'La mayoría de los reclamos se resuelven en 30 a 90 días. Los casos con sucesión o reclamos en competencia pueden tardar más.' },
+    { q: '¿Cuánto tarda el proceso?', a: 'La mayoría de los reclamos se resuelven en 60 a 120 días. Los casos con sucesión o reclamos en competencia pueden tardar más.' },
     { q: '¿Necesito contratar a mi propio abogado?', a: 'No. Los abogados de nuestra red participan en cada reclamo. No necesita un abogado aparte.' },
     { q: '¿Hay una fecha límite para reclamar?', a: 'Sí, y varía según el estado y el tipo de reclamo. Algunos plazos son cortos. Si le avisaron de fondos excedentes, contáctenos de inmediato.' },
   ],
