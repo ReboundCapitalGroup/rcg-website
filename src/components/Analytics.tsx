@@ -9,7 +9,7 @@ import { useEffect } from 'react'
  * Loads gtag.js after the page is interactive so it doesn't slow first paint.
  * Also records a "phone_call_click" event whenever a visitor taps any tel: link,
  * anywhere on the site. Form submissions are recorded as "generate_lead" from
- * the contact page (see trackLead below).
+ * both the Free Review form and the general Contact form (see trackLead below).
  *
  * In GA4, mark "generate_lead" and "phone_call_click" as key events
  * (Admin > Events) so they show up as conversions.

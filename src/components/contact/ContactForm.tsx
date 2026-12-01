@@ -8,6 +8,7 @@ import c from './contact.module.css'
 import { SMS_CONSENT_LEGAL, SMS_CONSENT_LEGAL_ES } from '@/lib/smsConsent'
 import { L } from '@/lib/i18n'
 import { useLang } from '@/lib/useLang'
+import { trackLead } from '@/components/Analytics'
 
 const T = {
   en: {
@@ -97,6 +98,7 @@ export default function ContactForm() {
         setSubmitting(false)
         return
       }
+      trackLead({ form: 'general_contact', topic, state })
       setSubmitted(true)
     } catch {
       setError(t.netErr)
