@@ -59,6 +59,7 @@ const organizationSchema = (lang: Lang) => ({
     'https://www.bbb.org/us/fl/miami-beach/profile/financial-consultants/rebound-capital-group-0633-92041559',
     'https://www.google.com/search?kgmid=/g/11w58_jbqt',
     'https://www.crunchbase.com/organization/rebound-capital-group',
+    'https://www.wikidata.org/wiki/Q142354707',
   ],
   areaServed: { '@type': 'Country', name: 'United States' },
   serviceType: [
