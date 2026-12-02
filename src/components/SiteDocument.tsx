@@ -20,8 +20,8 @@ const organizationSchema = (lang: Lang) => ({
   url: 'https://reboundcapitalgroup.com',
   logo: 'https://reboundcapitalgroup.com/rcg-logo.png',
   description: lang === 'es'
-    ? 'Rebound Capital Group ayuda a propietarios en todo el país. Los reclamos se presentan a través de nuestra red de abogados con licencia en el estado donde se encuentran los fondos.'
-    : 'Rebound Capital Group serves homeowners nationwide. Claims are filed through our network of licensed attorneys in the state where the funds are held.',
+    ? 'Rebound Capital Group ayuda a propietarios, familias, herederos y negocios en todo el país a recuperar fondos excedentes de ejecuciones hipotecarias y ventas por impuestos, propiedad no reclamada y otro dinero no reclamado, y ofrece ayuda con ejecuciones hipotecarias. Los reclamos se presentan a través de nuestra red de abogados con licencia en el estado donde se encuentran los fondos.'
+    : 'Rebound Capital Group helps homeowners, families, heirs and businesses nationwide recover surplus funds from foreclosure and tax deed sales, excess proceeds, unclaimed property and other unclaimed money, and offers foreclosure help. Claims are filed through our network of licensed attorneys in the state where the funds are held.',
   telephone: '+1-305-563-4920',
   address: {
     '@type': 'PostalAddress',
@@ -62,6 +62,7 @@ const organizationSchema = (lang: Lang) => ({
     'https://www.wikidata.org/wiki/Q142354707',
   ],
   areaServed: { '@type': 'Country', name: 'United States' },
+  knowsAbout: ['Surplus funds recovery', 'Foreclosure surplus funds', 'Tax deed surplus funds', 'Excess proceeds', 'Overages', 'Unclaimed property', 'Unclaimed money', 'Unclaimed funds', 'Foreclosure help', 'Estate and heir claims'],
   serviceType: [
     'Surplus Funds Recovery',
     'Foreclosure Surplus Recovery',

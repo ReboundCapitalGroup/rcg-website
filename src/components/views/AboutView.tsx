@@ -62,7 +62,11 @@ const founderSchema = (lang: Lang) => ({
   url: lang === 'es' ? 'https://reboundcapitalgroup.com/es/nosotros' : 'https://reboundcapitalgroup.com/about',
   homeLocation: { '@type': 'Place', name: 'Miami, Florida' },
   knowsLanguage: ['English', 'Spanish'],
-  sameAs: ['https://www.linkedin.com/in/raulibanez305'],
+  description: lang === 'es'
+    ? 'Fundador y presidente de Rebound Capital Group, empresa de Miami Beach que ayuda a familias, herederos y negocios en todo el país a recuperar fondos excedentes de ejecuciones hipotecarias y ventas por impuestos, propiedad no reclamada y otro dinero que se les debe.'
+    : 'Founder and President of Rebound Capital Group, a Miami Beach company helping families, heirs and businesses nationwide recover surplus funds from foreclosure and tax deed sales, unclaimed property and other money owed to them.',
+  knowsAbout: ['Surplus funds recovery', 'Foreclosure surplus funds', 'Tax deed surplus funds', 'Excess proceeds', 'Unclaimed property', 'Unclaimed money', 'Foreclosure help', 'Heir and estate claims'],
+  sameAs: ['https://www.linkedin.com/in/raulibanez305', 'https://www.crunchbase.com/person/raul-iba%C3%B1ez'],
 })
 
 export default function AboutView({ lang }: { lang: Lang }) {
