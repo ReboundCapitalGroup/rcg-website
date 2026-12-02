@@ -14,6 +14,9 @@ const organizationSchema = (lang: Lang) => ({
   '@id': 'https://reboundcapitalgroup.com/#organization',
   name: 'Rebound Capital Group LLC',
   legalName: 'Rebound Capital Group LLC',
+  alternateName: ['Rebound Capital Group', 'RCG'],
+  foundingDate: '2023',
+  founder: { '@id': 'https://reboundcapitalgroup.com/about#raul-ibanez' },
   url: 'https://reboundcapitalgroup.com',
   logo: 'https://reboundcapitalgroup.com/rcg-logo.png',
   description: lang === 'es'
@@ -54,6 +57,8 @@ const organizationSchema = (lang: Lang) => ({
     'https://www.tiktok.com/@reboundcapitalgroup',
     'https://www.reddit.com/user/ReboundCapitalGroup/',
     'https://www.bbb.org/us/fl/miami-beach/profile/financial-consultants/rebound-capital-group-0633-92041559',
+    'https://www.google.com/search?kgmid=/g/11w58_jbqt',
+    'https://www.crunchbase.com/organization/rebound-capital-group',
   ],
   areaServed: { '@type': 'Country', name: 'United States' },
   serviceType: [

@@ -48,11 +48,29 @@ const COPY = {
   },
 }
 
+const founderSchema = (lang: Lang) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  '@id': 'https://reboundcapitalgroup.com/about#raul-ibanez',
+  name: 'Raul Ibañez',
+  alternateName: 'Raul Ibanez',
+  givenName: 'Raul',
+  familyName: 'Ibañez',
+  jobTitle: lang === 'es' ? 'Fundador y presidente' : 'Founder & President',
+  worksFor: { '@id': 'https://reboundcapitalgroup.com/#organization' },
+  image: 'https://reboundcapitalgroup.com/raul-headshot.webp',
+  url: lang === 'es' ? 'https://reboundcapitalgroup.com/es/nosotros' : 'https://reboundcapitalgroup.com/about',
+  homeLocation: { '@type': 'Place', name: 'Miami, Florida' },
+  knowsLanguage: ['English', 'Spanish'],
+  sameAs: ['https://www.linkedin.com/in/raulibanez305'],
+})
+
 export default function AboutView({ lang }: { lang: Lang }) {
   const t = COPY[lang]
   const to = (href: string) => L(lang, href)
   return (
     <div className={h.page}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(founderSchema(lang)) }} />
       {/* HERO: our story */}
       <div className={`${h.wrap} ${sv.hero}`}>
         <div role="navigation" aria-label={t.crumbs} className={sv.crumbs}>
